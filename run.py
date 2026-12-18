@@ -1,4 +1,4 @@
-"""Entry point for AutoClip Studio."""
+"""Entry point for IAEDIT STUDIO."""
 
 import sys
 from app.main import main

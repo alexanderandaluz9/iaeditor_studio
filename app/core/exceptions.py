@@ -1,4 +1,4 @@
-"""Centralized exception hierarchy for AutoClip Studio."""
+"""Centralized exception hierarchy for IAEDIT STUDIO."""
 
 
 class AutoClipError(Exception):

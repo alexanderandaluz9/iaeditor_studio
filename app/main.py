@@ -1,4 +1,4 @@
-"""Application bootstrap for AutoClip Studio."""
+"""Application bootstrap for IAEDIT STUDIO."""
 
 from __future__ import annotations
 

@@ -23,7 +23,7 @@ from app.workers.processing_worker import ProcessingWorker, build_default_pipeli
 
 
 class MainWindow(QMainWindow):
-    """Primary desktop window for AutoClip Studio."""
+    """Primary desktop window for IAEDIT STUDIO."""
 
     def __init__(
         self,

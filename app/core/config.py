@@ -41,7 +41,7 @@ EDITING_STYLES: dict[str, dict[str, str]] = {
 class AppConfig:
     """Immutable runtime configuration resolved relative to the project root."""
 
-    app_name: str = "AutoClip Studio"
+    app_name: str = "IAEDIT STUDIO"
     app_version: str = "0.1.0"
     base_dir: Path = field(default_factory=lambda: Path(__file__).resolve().parents[2])
 

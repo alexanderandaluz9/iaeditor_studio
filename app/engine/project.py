@@ -39,7 +39,7 @@ class EditingConfig:
 
 @dataclass
 class Project:
-    """Represents an AutoClip Studio editing project."""
+    """Represents an IAEDIT STUDIO editing project."""
 
     project_id: str
     name: str

@@ -39,7 +39,7 @@ class HomePage(QWidget):
 
         header = QHBoxLayout()
         title_box = QVBoxLayout()
-        title = QLabel("AutoClip Studio")
+        title = QLabel("IAEDIT STUDIO")
         title.setObjectName("PageTitle")
         subtitle = QLabel(
             "Producción automática de video en local. Sin servicios externos."

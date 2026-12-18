@@ -1,4 +1,4 @@
-"""Centralized logging configuration for AutoClip Studio."""
+"""Centralized logging configuration for IAEDIT STUDIO."""
 
 from __future__ import annotations
 

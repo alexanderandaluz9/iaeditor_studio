@@ -1,4 +1,4 @@
-# AutoClip Studio
+# IAEDIT STUDIO
 
 Aplicación de escritorio para Windows orientada a la edición automática de video mediante procesamiento local e inteligencia artificial.
 

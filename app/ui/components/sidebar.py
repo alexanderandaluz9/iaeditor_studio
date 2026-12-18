@@ -20,7 +20,7 @@ class Sidebar(QFrame):
         layout.setContentsMargins(16, 20, 16, 16)
         layout.setSpacing(6)
 
-        logo = QLabel("AutoClip Studio")
+        logo = QLabel("IAEDIT STUDIO")
         logo.setObjectName("SidebarLogo")
         subtitle = QLabel("Edición local con IA")
         subtitle.setObjectName("SidebarSubtitle")
