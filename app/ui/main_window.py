@@ -122,6 +122,7 @@ class MainWindow(QMainWindow):
 
         self._worker_thread.started.connect(self._worker.run)
         self._worker.progress_updated.connect(self.processing_page.handle_progress)
+        self._worker.log_emitted.connect(self.processing_page.append_log)
         self._worker.finished.connect(self._on_worker_finished)
         self._worker.cancelled.connect(self._on_worker_cancelled)
         self._worker.failed.connect(self._on_worker_failed)
